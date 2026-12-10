@@ -12,7 +12,7 @@ window.SITE = {
   email: "vnlam@usc.edu",
   linkedin: "https://www.linkedin.com/in/vyda-lam",
   phone: "",
-  resumeUrl: "",
+  resumeUrl: "Vyda Lam - Password Protected Resume.pdf",
   showHints: true,   // false hides the "artifact goes here" notes
 
   nav: [
