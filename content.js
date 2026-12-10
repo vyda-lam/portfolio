@@ -58,10 +58,15 @@ window.SITE = {
           ] },
         { id: "tide", title: "Tide", role: "Strategy Analyst", org: "Tide", dates: "Sept 2023 to April 2024", year: "2024", color: "#FFAD89",
           line: "3rd at District 15.",
-          did: ["Analyzed 500 survey responses with crosstabulation.", "Hosted 15 user-testing interviews on campaign deliverables."],
+          did: ["Ran the survey and interpreted the results: 500 responses, crosstabulated.", "Ran copy testing on 10+ campaign activations.", "Hosted 15 user-testing interviews."],
           parts: [
-            { title: "Survey analysis", description: "500 responses, crosstabulated.", src: "" },
-            { title: "User testing", description: "15 interviews on the deliverables.", src: "" }
+            { title: "Care on Cold", description: "The campaign: Be the Ripple of Change.", src: ["tide-01.jpg", "tide-02.jpg"] },
+            { title: "Survey findings", description: "83% of Tide users feel positively about the brand, but 76% don't know every Tide product works in cold water.", src: ["tide-03.jpg", "tide-04.jpg"] },
+            { title: "Positioning", description: "Where the findings led.", src: ["tide-05.jpg"] },
+            { title: "Copy testing", description: "10+ activations tested. Self-reported scores on switching to cold and on awareness moved from under 5 to over 8 out of 10.", src: ["tide-06.jpg"] },
+            { title: "Creative and deliverables", description: "The concept and what it became.", src: ["tide-07.jpg", "tide-08.jpg", "tide-09.jpg"] },
+            { title: "Media and budget", description: "Channels, timeline and budget.", src: ["tide-10.jpg", "tide-11.jpg", "tide-12.jpg"] },
+            { title: "Conclusion", description: "Projected KPIs and results.", src: ["tide-13.jpg"] }
           ] }
       ] }
     ] },
