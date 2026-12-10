@@ -4,61 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Connect | Vyda Lam</title>
-  <meta name="description" content="Get in touch with Vyda Lam.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3c6 0 13 5 13 13s-6 13-13 13S3 23 3 16 10 3 16 3z' fill='%23B5451B'/%3E%3C/svg%3E">
-  <link rel="preload" href="fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3c6 0 13 5 13 13s-6 13-13 13S3 23 3 16 10 3 16 3z' fill='%23FF8161'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
-  <noscript><style>.rise,[data-reveal]{opacity:1!important}.loader{display:none!important}</style></noscript>
+  <noscript><style>.rise{opacity:1!important}</style></noscript>
 </head>
 <body data-page="connect">
   <main id="main">
-
-    <section class="page-head">
-      <p class="eyebrow rise" style="--d:0">Connect</p>
-      <h1 class="display rise" style="--d:1">Let's <em>talk.</em></h1>
-      <p class="lede rise" style="--d:2">I'm always up for a conversation about consumer behavior, campaigns, data, or a good crossword clue. Send a note below or reach me directly.</p>
+    <section class="page-head"><h1 class="rise">Let's talk.</h1></section>
+    <section class="block">
+      <a class="big-link rise" style="--d:1" id="emailLink" href="#"></a>
+      <p class="rise" style="--d:2"><button class="btn btn--ghost" type="button" id="copyBtn">Copy email</button> <a class="btn btn--ghost" id="liLink" target="_blank" rel="noopener" href="#">LinkedIn</a> <a class="btn btn--ghost" id="resumeLink" target="_blank" rel="noopener" href="#" hidden>Resume</a></p>
+      <p class="muted rise" style="--d:3" id="metaLine"></p>
     </section>
-
-    <section class="connect-grid">
-
-      <div class="bottle rise" style="--d:3" id="bottle">
-        <form id="bottleForm" novalidate>
-          <h2>A message in a bottle</h2>
-          <p class="bottle__sub">Write it here and it floats off into your email app, ready to send.</p>
-          <label class="field"><span>Your name</span><input type="text" name="name" autocomplete="name" required></label>
-          <label class="field"><span>Your email (optional)</span><input type="email" name="email" autocomplete="email"></label>
-          <label class="field"><span>What's on your mind?</span><textarea name="message" rows="5" required></textarea></label>
-          <p class="form-note" id="formNote" role="alert" hidden></p>
-          <button class="btn" type="submit">Float it over</button>
-        </form>
-        <div class="sail" id="sail" aria-live="polite" hidden>
-          <svg class="boat" viewBox="0 0 120 90" aria-hidden="true">
-            <path class="boat__sail" d="M60 6 L60 56 L18 56 Z"/>
-            <path class="boat__sail boat__sail--b" d="M64 14 L64 56 L100 56 Z"/>
-            <path class="boat__hull" d="M10 60 H110 L96 78 H24 Z"/>
-          </svg>
-          <p class="sail__msg" id="sailMsg">Your note is on its way.</p>
-          <p class="sail__sub" id="sailSub"></p>
-        </div>
-      </div>
-
-      <div class="direct rise" style="--d:4">
-        <p class="eyebrow">Or go direct</p>
-        <a class="big-link" id="emailLink" href="#"></a>
-        <div class="direct__row">
-          <button class="btn btn--ghost" type="button" id="copyBtn">Copy email</button>
-          <a class="btn btn--ghost" id="liLink" target="_blank" rel="noopener" href="#">LinkedIn</a>
-          <a class="btn btn--ghost" id="resumeLink" target="_blank" rel="noopener" href="#" hidden>Resume</a>
-        </div>
-        <p class="direct__meta" id="metaLine"></p>
-      </div>
-
-    </section>
-
-    <div class="waves" aria-hidden="true"><div class="w w1"></div><div class="w w2"></div></div>
-
   </main>
-
   <script src="content.js"></script>
   <script src="watercolor.js"></script>
   <script src="site.js"></script>

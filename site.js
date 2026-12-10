@@ -60,7 +60,7 @@
     footer.innerHTML =
       '<div class="site-footer__inner">' +
       '<p class="site-footer__big">Thanks for stopping by.</p>' +
-      '<p>&copy; ' + new Date().getFullYear() + ' ' + S.name + '. Made with water, pigment and a lot of open tabs.</p>' +
+      '<p>&copy; ' + new Date().getFullYear() + ' ' + S.name + '. Made with water and pigment.</p>' +
       '<p class="site-footer__links"><a href="mailto:' + S.email + '">' + S.email + '</a><a href="' + S.linkedin + '" target="_blank" rel="noopener">LinkedIn</a></p>' +
       '</div>';
     document.body.appendChild(footer);
@@ -72,10 +72,6 @@
       document.body.appendChild(w);
     }
 
-    // paper washes canvas (sits behind everything)
-    var pc = el('canvas', 'paper-canvas');
-    pc.setAttribute('aria-hidden', 'true');
-    document.body.insertBefore(pc, document.body.firstChild);
   }
 
   /* ---------------- paper washes ---------------- */
@@ -88,6 +84,7 @@
   var washes = [], paperProg = 0, paperCanvas, paperCtx;
   function setupPaper() {
     paperCanvas = document.querySelector('.paper-canvas');
+    if (!paperCanvas) return;
     paperCtx = paperCanvas.getContext('2d');
     washes = (BG[page] || BG.home).map(function (b, i) {
       return { x: b[0], y: b[1], r: b[2], w: new VL.Wash(b[3], 101 + i * 17 + page.length, { layers: 22, alpha: 0.05, variance: 0.36 }) };
@@ -114,6 +111,7 @@
     });
   }
   function growPaper() {
+    if (!paperCanvas) return;
     if (reduce) { paperProg = 1; drawPaper(1); return; }
     var t0 = performance.now(), dur = 2000;
     (function tick(now) {

@@ -4,22 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Vyda Lam | Portfolio</title>
-  <meta name="description" content="Vyda Lam is a marketing strategist studying consumer behavior at USC Marshall. Campaigns, consulting and communications work.">
-  <meta property="og:title" content="Vyda Lam | Portfolio">
-  <meta property="og:description" content="Campaign strategy, consulting and data, leadership, and communications.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3c6 0 13 5 13 13s-6 13-13 13S3 23 3 16 10 3 16 3z' fill='%23B5451B'/%3E%3C/svg%3E">
-  <link rel="preload" href="fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="description" content="Vyda Lam is a marketing strategist studying consumer behavior at USC Marshall.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3c6 0 13 5 13 13s-6 13-13 13S3 23 3 16 10 3 16 3z' fill='%23FF8161'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
-  <!-- Show the loader once per visit. Add ?intro to the address to replay it. -->
   <script>try{if(!sessionStorage.getItem('vl_seen')||/[?&]intro/.test(location.search))document.documentElement.classList.add('loading')}catch(e){}</script>
-  <noscript><style>.rise,[data-reveal]{opacity:1!important}.loader{display:none!important}</style></noscript>
+  <noscript><style>.rise{opacity:1!important}.loader{display:none!important}</style></noscript>
 </head>
 <body data-page="home">
-
-  <!-- ===== LOADING PAGE ===== -->
   <div class="loader" id="loader" aria-hidden="true">
     <canvas></canvas>
-    <p class="loader__top">Portfolio, in watercolor</p>
+    <p class="loader__top">Portfolio</p>
     <p class="loader__cap">wetting the paper</p>
     <p class="loader__count"><span class="loader__num">000</span><span class="loader__pct">%</span></p>
     <h2 class="loader__name">Vyda Lam</h2>
@@ -27,55 +21,17 @@
   </div>
 
   <main id="main">
-
-    <!-- ===== LANDING ===== -->
-    <section class="hero" id="top">
-      <p class="hero__eyebrow rise" style="--d:0">Los Angeles &middot; M.S. Marketing, USC Marshall</p>
-      <h1 class="hero__name" id="heroName" aria-label="Vyda Lam">
-        <span class="line" data-split>Vyda</span>
-        <span class="line"><span data-split>Lam</span><span class="hero__dot" aria-hidden="true">.</span></span>
-      </h1>
+    <section class="hero">
+      <h1 class="hero__name" id="heroName" aria-label="Vyda Lam"><span class="line" data-split>Vyda</span><span class="line"><span data-split>Lam</span><span class="hero__dot" aria-hidden="true">.</span></span></h1>
       <p class="hero__lede rise" style="--d:2" id="heroLede"></p>
-      <div class="hero__cta rise" style="--d:3">
-        <a class="btn" href="projects.html">See the work</a>
-        <a class="btn btn--ghost" href="about.html">About me</a>
-      </div>
-      <p class="hero__hint rise" style="--d:4"><span class="hero__hint-dot"></span>Move your cursor. The paper is wet. Click to drop some paint.</p>
+      <p class="hero__hint rise" style="--d:3">Drag your cursor anywhere to paint.</p>
     </section>
 
-    <section class="section" aria-labelledby="areasH">
-      <div class="section__head" data-reveal>
-        <p class="eyebrow">The work, by area</p>
-        <h2 id="areasH">Four ways I like to work.</h2>
-      </div>
-      <div class="pots" id="pots"></div>
+    <section class="block">
+      <h2 class="label">Selected work</h2>
+      <div class="rows" id="work"></div>
+      <p class="more"><a href="projects.html">All projects</a></p>
     </section>
-
-    <section class="section" aria-labelledby="numH">
-      <div class="section__head" data-reveal>
-        <p class="eyebrow">By the numbers</p>
-        <h2 id="numH">A few things I can count.</h2>
-      </div>
-      <div class="stats" id="stats"></div>
-    </section>
-
-    <section class="section section--wide" aria-labelledby="featH">
-      <div class="section__head" data-reveal>
-        <p class="eyebrow">Featured</p>
-        <h2 id="featH">Start here.</h2>
-        <p class="drag-hint">Drag sideways, or scroll.</p>
-      </div>
-      <div class="rail" id="rail" tabindex="0" aria-label="Featured projects"></div>
-    </section>
-
-    <section class="section now" aria-labelledby="nowH">
-      <div data-reveal>
-        <p class="eyebrow" id="nowH">Right now</p>
-        <p class="now__text" id="nowText"></p>
-        <p><a class="btn btn--ghost" href="about.html">More about me</a> <a class="btn" href="connect.html">Say hello</a></p>
-      </div>
-    </section>
-
   </main>
 
   <script src="content.js"></script>
