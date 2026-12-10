@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Vyda Lam</title>
+  <meta name="description" content="About Vyda Lam: business psychology, computational social science, and a master's in marketing focused on consumer behavior.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3c6 0 13 5 13 13s-6 13-13 13S3 23 3 16 10 3 16 3z' fill='%23B5451B'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <noscript><style>.rise,[data-reveal]{opacity:1!important}.loader{display:none!important}</style></noscript>
+</head>
+<body data-page="about">
+  <main id="main">
+
+    <section class="page-head">
+      <p class="eyebrow rise" style="--d:0">About</p>
+      <h1 class="display rise" style="--d:1">Hi, I'm <em>Vyda</em>.</h1>
+    </section>
+
+    <section class="about-intro">
+      <figure class="portrait rise" style="--d:2" id="portrait">
+        <!-- Replace assets/img/vyda.jpg with your photo. Until then, the initials show. -->
+        <img src="assets/img/vyda.jpg" alt="Portrait of Vyda Lam" width="480" height="560">
+        <span class="portrait__fallback" aria-hidden="true">VL</span>
+      </figure>
+
+      <div class="prose rise" style="--d:3">
+        <!-- EDIT THESE PARAGRAPHS: they are plain text. -->
+        <p class="prose__lead">I'm a marketer who got hooked on one question: why do people pick the thing they pick?</p>
+        <p>I followed it through a degree in Business Psychology at UC San Diego, with a minor in Computational Social Science, which is a polite way of saying I like both the interview transcript and the spreadsheet.</p>
+        <p>Now I'm at USC Marshall for a master's in Marketing with a focus on consumer behavior, learning how brands can use analytics to make better decisions without losing the human part.</p>
+        <p>Outside of work: swimming, crosswords, matcha, and being chronically online, which I will defend as market research.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="podH">
+      <div class="section__head" data-reveal>
+        <p class="eyebrow">The plot twist</p>
+        <h2 id="podH">Three years of NSAC. 3rd, then 2nd, then 1st.</h2>
+        <p class="section__sub">The National Student Advertising Competition taught me more than any single class. Each year I took on a bigger role, and the District 15 result climbed with it. Tap a bar to open the project.</p>
+      </div>
+      <div class="podium" id="podium"></div>
+    </section>
+
+    <section class="section" aria-labelledby="tlH">
+      <div class="section__head" data-reveal>
+        <p class="eyebrow">The river</p>
+        <h2 id="tlH">Where I've studied, led and worked.</h2>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filter timeline"></div>
+      <ol class="river" id="river"></ol>
+      <div class="honors" id="honors" data-reveal></div>
+    </section>
+
+    <section class="section" aria-labelledby="skH">
+      <div class="section__head" data-reveal>
+        <p class="eyebrow">The palette</p>
+        <h2 id="skH">Tools I reach for.</h2>
+      </div>
+      <div class="skills" id="skills"></div>
+    </section>
+
+    <section class="section" aria-labelledby="inH">
+      <div class="section__head" data-reveal>
+        <p class="eyebrow">The pond</p>
+        <h2 id="inH">Things I'll talk about for too long.</h2>
+        <p class="section__sub">Drag them around. They float back eventually.</p>
+      </div>
+      <div class="pond" id="pond" data-reveal></div>
+    </section>
+
+  </main>
+
+  <script src="js/content.js"></script>
+  <script src="js/watercolor.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/cards.js"></script>
+  <script src="js/about.js"></script>
+</body>
+</html>
