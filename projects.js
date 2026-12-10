@@ -53,7 +53,8 @@
       '<aside class="notes"><p class="notes__org">' + esc(p.org) + ' &middot; ' + esc(p.dates) + '</p><h2 id="stTitle">' + esc(p.title) + '</h2><p class="notes__role">' + esc(p.role) + '</p>' +
       '<h3 class="label">What I did</h3><ul class="did">' + p.did.map(function (d) { return '<li>' + esc(d) + '</li>'; }).join('') + '</ul>' +
       '<h3 class="label">In the viewer</h3><ol class="parts">' + p.parts.map(function (pt, k) {
-        return '<li class="part" data-i="' + k + '"><button type="button" class="part__btn" data-act="part" data-i="' + k + '"><span class="part__num">' + (k + 1) + '</span>' + esc(pt.title) + '</button><p class="part__d">' + esc(pt.description) + '</p></li>';
+        var head = (pt.group && (k === 0 || p.parts[k - 1].group !== pt.group)) ? '<li class="part-group">' + esc(pt.group) + '</li>' : '';
+        return head + '<li class="part" data-i="' + k + '"><button type="button" class="part__btn" data-act="part" data-i="' + k + '"><span class="part__num">' + (k + 1) + '</span>' + esc(pt.title) + '</button><p class="part__d">' + esc(pt.description) + '</p></li>';
       }).join('') + '</ol></aside></div></div>';
     show(cur.part, true);
   }
@@ -63,7 +64,7 @@
     var stage = document.getElementById('stage');
     stage.innerHTML = artifact(p.parts[k], p);
     stage.classList.remove('is-in'); void stage.offsetWidth; stage.classList.add('is-in');
-    document.getElementById('vNow').textContent = (k + 1) + ' / ' + n + '  ' + p.parts[k].title;
+    document.getElementById('vNow').textContent = (k + 1) + ' / ' + n + '  ' + (p.parts[k].group ? p.parts[k].group.split(':')[0] + ': ' : '') + p.parts[k].title;
     studio.querySelectorAll('.part').forEach(function (li, i) { li.classList.toggle('is-active', i === k); });
     if (!first) history.replaceState(null, '', '#/' + p.id + '/' + (k + 1));
   }

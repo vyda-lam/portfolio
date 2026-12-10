@@ -98,8 +98,12 @@ window.SITE = {
           line: "Rebrand, plus social engagement up 150%.",
           did: ["Led the website and social rebrand.", "Ran the largest recruitment cycle in club history."],
           parts: [
-            { title: "Rebrand", description: "Website and social media.", src: "" },
-            { title: "Recruitment", description: "The largest cycle in club history.", src: "" }
+            { group: "Fall 2025 Recruitment: Unlock your Next Mission", title: "Instagram interface", description: "The campaign on our Instagram profile.", src: "" },
+            { group: "Fall 2025 Recruitment: Unlock your Next Mission", title: "LinkedIn interface", description: "The campaign on our LinkedIn page.", src: "" },
+            { group: "Fall 2025 Recruitment: Unlock your Next Mission", title: "Sample posts", description: "A few of the posts I made.", src: "" },
+            { group: "Winter 2026 Recruitment: Choose your Evolution", title: "Instagram interface", description: "The campaign on our Instagram profile.", src: "" },
+            { group: "Winter 2026 Recruitment: Choose your Evolution", title: "LinkedIn interface", description: "The campaign on our LinkedIn page.", src: "" },
+            { group: "Winter 2026 Recruitment: Choose your Evolution", title: "Sample posts", description: "A few of the posts I made.", src: "" }
           ] },
         { id: "productspace", title: "Product Space", role: "Marketing Lead", org: "Product Space, UC San Diego", dates: "May 2025 to June 2026", year: "2026", color: "#FFAD89",
           line: "Account engagement up 200%.",
