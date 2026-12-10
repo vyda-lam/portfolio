@@ -12,7 +12,7 @@ window.SITE = {
   email: "vnlam@usc.edu",
   linkedin: "https://www.linkedin.com/in/vyda-lam",
   phone: "",
-  resumeUrl: "Vyda Lam - Password Protected Resume.pdf",
+  resumeUrl: "",
   showHints: true,   // false hides the "artifact goes here" notes
 
   nav: [
@@ -50,11 +50,11 @@ window.SITE = {
           ] },
         { id: "att", title: "AT&T", role: "Creative Strategist", org: "AT&T", dates: "Sept 2024 to April 2025", year: "2025", color: "#FFC1A6",
           line: "2nd at District 15.",
-          did: ["Analyzed 500+ consumer responses.", "Worked on 18+ creative deliverables.", "Presented the 20-minute pitch."],
+          did: ["Made the \"I know a guy, who knows a guy\" video.", "Analyzed 500+ consumer responses.", "Presented the 20-minute pitch."],
           parts: [
-            { title: "Consumer research", description: "Analysis of 500+ consumer responses.", src: "" },
-            { title: "Creative", description: "18+ creative deliverables.", src: "" },
-            { title: "The pitch", description: "A 20-minute presentation.", src: "" }
+            { title: "Cover", description: "Connecting Changes Everything, Team 556.", src: "att-01.jpg" },
+            { title: "Executive summary", description: "The campaign idea for Gen Z.", src: "att-03.jpg" },
+            { title: "Deliverable spotlight", description: "I made the \"I know a guy, who knows a guy\" video, a fast-paced ad about leaning on your network.", src: "att-02.jpg" }
           ] },
         { id: "tide", title: "Tide", role: "Strategy Analyst", org: "Tide", dates: "Sept 2023 to April 2024", year: "2024", color: "#FFAD89",
           line: "3rd at District 15.",
