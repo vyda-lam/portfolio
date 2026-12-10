@@ -157,7 +157,7 @@
   function Trail(opts) {
     opts = opts || {};
     var self = this;
-    this.palette = opts.palette || ['#B5451B', '#C9B99A', '#D49A2A', '#C77B6B'];
+    this.palette = opts.palette || ['#FF8161', '#FFC1A6', '#FFAD89', '#4AFFE5'];
     this.mode = 'mix';      // 'mix' drifts through the palette, or a hex colour
     this.parts = [];
     this.max = 950;
@@ -329,7 +329,7 @@
       if (rt >= 1) { self.ripples.splice(j, 1); continue; }
       ctx.beginPath();
       ctx.arc(rp.x, rp.y, 8 + easeOut(rt) * 90, 0, 6.283);
-      ctx.strokeStyle = 'rgba(80,60,50,' + (0.22 * (1 - rt)).toFixed(3) + ')';
+      ctx.strokeStyle = 'rgba(90,40,20,' + (0.22 * (1 - rt)).toFixed(3) + ')';
       ctx.lineWidth = 1.2;
       ctx.stroke();
     }

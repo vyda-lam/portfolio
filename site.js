@@ -80,10 +80,10 @@
 
   /* ---------------- paper washes ---------------- */
   var BG = {
-    home:     [[.10, .16, .30, '#C9B99A'], [.90, .10, .26, '#D49A2A'], [.84, .74, .34, '#B5451B'], [.04, .90, .24, '#C77B6B'], [.50, .52, .18, '#C9B99A']],
-    about:    [[.92, .20, .30, '#C77B6B'], [.06, .62, .28, '#C9B99A'], [.80, .88, .30, '#D49A2A'], [.30, .06, .18, '#7C8F6B']],
-    projects: [[.04, .12, .28, '#C9B99A'], [.96, .50, .30, '#B5451B'], [.30, .96, .26, '#3B4A6B'], [.70, .04, .16, '#D49A2A']],
-    connect:  [[.18, .30, .30, '#D49A2A'], [.88, .30, .26, '#C77B6B'], [.50, .96, .34, '#3B4A6B'], [.06, .90, .22, '#C9B99A']]
+    home:     [[.10, .16, .30, '#FFC1A6'], [.90, .10, .26, '#FFAD89'], [.84, .74, .34, '#FF8161'], [.04, .90, .24, '#4AFFE5'], [.50, .52, .18, '#FFC1A6']],
+    about:    [[.92, .20, .30, '#4AFFE5'], [.06, .62, .28, '#FFC1A6'], [.80, .88, .30, '#FFAD89'], [.30, .06, .18, '#00D6B7']],
+    projects: [[.04, .12, .28, '#FFC1A6'], [.96, .50, .30, '#FF8161'], [.30, .96, .26, '#00B298'], [.70, .04, .16, '#FFAD89']],
+    connect:  [[.18, .30, .30, '#FFAD89'], [.88, .30, .26, '#4AFFE5'], [.50, .96, .34, '#00B298'], [.06, .90, .22, '#FFC1A6']]
   };
   var washes = [], paperProg = 0, paperCanvas, paperCtx;
   function setupPaper() {
@@ -124,14 +124,14 @@
   }
 
   /* ---------------- page transitions ---------------- */
-  var WIPE_COLORS = { 'index.html': '#D49A2A', 'about.html': '#C9B99A', 'projects.html': '#B5451B', 'connect.html': '#C77B6B' };
+  var WIPE_COLORS = { 'index.html': '#FFAD89', 'about.html': '#FFC1A6', 'projects.html': '#FF8161', 'connect.html': '#4AFFE5' };
   function wipes() { return document.querySelectorAll('.wipe'); }
 
   function navigate(href, x, y, color) {
     if (reduce) { location.href = href; return; }
     var ws = wipes();
     var origin = x + 'px ' + y + 'px';
-    ws[0].style.background = '#E4D8C3';
+    ws[0].style.background = '#FFD5BF';
     ws[1].style.background = color;
     ws.forEach(function (w, i) {
       w.style.transition = 'none';
@@ -149,7 +149,7 @@
     sess('vl_wipe', null);
     if (!info || Date.now() - info.t > 5000 || reduce) { done(); return; }
     var ws = wipes(), origin = info.x + 'px ' + info.y + 'px';
-    ws[0].style.background = '#E4D8C3';
+    ws[0].style.background = '#FFD5BF';
     ws[1].style.background = info.color;
     ws.forEach(function (w) {
       w.style.transition = 'none';
@@ -177,7 +177,7 @@
       var f = u.pathname.split('/').pop() || 'index.html';
       var x = e.clientX || window.innerWidth / 2, y = e.clientY || 40;
       if (!e.clientX && a.getBoundingClientRect) { var r = a.getBoundingClientRect(); x = r.left + r.width / 2; y = r.top + r.height / 2; }
-      navigate(u.href, x, y, WIPE_COLORS[f] || '#B5451B');
+      navigate(u.href, x, y, WIPE_COLORS[f] || '#FF8161');
     });
     window.addEventListener('pageshow', function (e) {
       if (e.persisted) wipes().forEach(function (w) { w.style.transition = 'none'; w.style.clipPath = 'circle(0px at 50% 50%)'; });

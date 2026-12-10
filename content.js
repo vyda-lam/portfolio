@@ -49,12 +49,12 @@ window.SITE = {
 
   /* ---- Brush colours (the cursor trail + the colour dock) ---- */
   palette: [
-    { name: "Burnt orange", hex: "#B5451B" },
-    { name: "Sand",         hex: "#C9B99A" },
-    { name: "Ochre",        hex: "#D49A2A" },
-    { name: "Rose clay",    hex: "#C77B6B" },
-    { name: "Sage",         hex: "#7C8F6B" },
-    { name: "Indigo ink",   hex: "#3B4A6B" }
+    { name: "Coral", hex: "#FF8161" },
+    { name: "Peach",         hex: "#FFC1A6" },
+    { name: "Soft coral",        hex: "#FFAD89" },
+    { name: "Aqua",    hex: "#4AFFE5" },
+    { name: "Mint",         hex: "#00D6B7" },
+    { name: "Teal",   hex: "#00B298" }
   ],
 
   /* ======================================================================
@@ -76,7 +76,7 @@ window.SITE = {
     {
       id: "strategy",
       title: "Campaign Strategy",
-      color: "#B5451B",
+      color: "#FF8161",
       blurb: "Full campaigns built for real brands and pitched to industry professionals.",
       groups: [
         {
@@ -91,7 +91,7 @@ window.SITE = {
               role: "Executive Strategist",
               dates: "Sept 2025 to May 2026",
               year: "2026",
-              color: "#B5451B",
+              color: "#FF8161",
               summary: "An eight-month campaign for the NFL, boiled down into one presentation for the NFL Marketing C-Suite. The theme was Play for More.",
               result: "1st place at District 15 and 7th nationally out of 103 undergraduate teams. UCSD's first-ever District 15 win.",
               stats: [
@@ -125,7 +125,7 @@ window.SITE = {
               role: "Creative Strategist",
               dates: "Sept 2024 to April 2025",
               year: "2025",
-              color: "#C9B99A",
+              color: "#FFC1A6",
               summary: "A campaign built on what consumers actually told us. I analyzed the research, shaped the messaging, and helped turn it into creative.",
               result: "2nd place at District 15 NSAC.",
               stats: [
@@ -156,7 +156,7 @@ window.SITE = {
               role: "Strategy Analyst",
               dates: "Sept 2023 to April 2024",
               year: "2024",
-              color: "#D49A2A",
+              color: "#FFAD89",
               summary: "My first NSAC campaign, and my first time turning survey data and interviews into recommendations a team could build on.",
               result: "3rd place at District 15 NSAC.",
               stats: [
@@ -185,7 +185,7 @@ window.SITE = {
     {
       id: "consulting",
       title: "Consulting and Data",
-      color: "#3B4A6B",
+      color: "#00B298",
       blurb: "Research and datasets that a client can act on.",
       groups: [
         {
@@ -200,7 +200,7 @@ window.SITE = {
               role: "Project Manager, Triton Consulting Group",
               dates: "Jan 2025 to Mar 2025",
               year: "2025",
-              color: "#3B4A6B",
+              color: "#00B298",
               summary: "I managed a five-person team to build a dataset of San Diego small businesses, using Python and Stata, to support the County's go-to-market strategy.",
               result: "The project established a partnership between Triton Consulting Group and the County Office for three more projects.",
               stats: [
@@ -238,7 +238,7 @@ window.SITE = {
               role: "Project Manager",
               dates: "April 2025 to June 2025",
               year: "2025",
-              color: "#7C8F6B",
+              color: "#00D6B7",
               summary: "I researched e-commerce brands for OutoftheBlue.ai and turned what I found into positioning and targeting recommendations for the client.",
               result: "Coordinated deliverables, timelines and stakeholder communication across 2 projects.",
               stats: [
@@ -266,7 +266,7 @@ window.SITE = {
     {
       id: "leadership",
       title: "Leadership and Community",
-      color: "#C77B6B",
+      color: "#4AFFE5",
       blurb: "Student organizations where I got to build things and bring people along.",
       groups: [
         {
@@ -281,7 +281,7 @@ window.SITE = {
               role: "Vice President of Marketing",
               dates: "Jan 2024 to June 2026",
               year: "2026",
-              color: "#C77B6B",
+              color: "#4AFFE5",
               summary: "I led the website and social media rebrand, and ran the largest recruitment cycle in the club's history.",
               result: "Used attendee feedback to increase social engagement by 150%.",
               stats: [
@@ -308,7 +308,7 @@ window.SITE = {
               role: "Marketing Lead",
               dates: "May 2025 to June 2026",
               year: "2026",
-              color: "#D49A2A",
+              color: "#FFAD89",
               summary: "I designed a product marketing curriculum and led the marketing that brought people in.",
               result: "Recruitment marketing increased @productspaceatucsd engagement by 200%.",
               stats: [
@@ -339,7 +339,7 @@ window.SITE = {
               role: "Vice President",
               dates: "Sept 2025 to June 2026",
               year: "2026",
-              color: "#C9B99A",
+              color: "#FFC1A6",
               summary: "I managed partnerships and external communications, and planned events that helped a 35-person marketing team get on the same page.",
               result: "A 16% increase in final creative ad deliverables, and outreach accelerated by 6 months.",
               stats: [
@@ -368,7 +368,7 @@ window.SITE = {
     {
       id: "impact",
       title: "Communications and Impact",
-      color: "#7C8F6B",
+      color: "#00D6B7",
       blurb: "Mission-driven communications: surveys, dashboards and messaging for education nonprofits.",
       groups: [
         {
@@ -383,7 +383,7 @@ window.SITE = {
               role: "External Affairs Summer Intern",
               dates: "July 2024 to Oct 2024",
               year: "2024",
-              color: "#7C8F6B",
+              color: "#00D6B7",
               summary: "Surveys, analytics and messaging to support communications and pre-launch fundraising.",
               result: "Monitored KPIs including 8,000+ monthly web clicks in Google Analytics and built donor dashboards.",
               stats: [
@@ -409,7 +409,7 @@ window.SITE = {
               role: "Marketing and Communications Summer Intern",
               dates: "July 2023 to Oct 2023",
               year: "2023",
-              color: "#5E8C86",
+              color: "#89FFEE",
               summary: "Behind-the-scenes work that keeps a media and PR team moving: organized resources, documented SEO and benchmarks, and kept contacts in order.",
               result: "",
               stats: [],
@@ -459,8 +459,8 @@ window.SITE = {
         points: ["Organized resources and digital assets, and documented SEO tagging, benchmarks and media contacts."] }
     ],
     skills: [
-      { group: "Analytics", color: "#3B4A6B", items: ["Excel", "Python (pandas)", "SQL", "Tableau", "Qualtrics", "Stata", "SPSS", "RStudio (R)", "Sawtooth"] },
-      { group: "Marketing and design", color: "#B5451B", items: ["Google Analytics", "A/B Testing", "Figma", "Adobe", "Canva", "Framer"] }
+      { group: "Analytics", color: "#00B298", items: ["Excel", "Python (pandas)", "SQL", "Tableau", "Qualtrics", "Stata", "SPSS", "RStudio (R)", "Sawtooth"] },
+      { group: "Marketing and design", color: "#FF8161", items: ["Google Analytics", "A/B Testing", "Figma", "Adobe", "Canva", "Framer"] }
     ],
     interests: ["Technology", "Social impact", "Swimming", "Being chronically online", "Matcha", "Advertising", "Crosswords"]
   }

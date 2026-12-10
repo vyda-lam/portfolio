@@ -24,13 +24,13 @@
   window.addEventListener('resize', size);
 
   var blooms = [
-    { x: .30, y: .46, r: .30, c: '#B5451B', s: 0.00, e: .38, seed: 11 },
-    { x: .68, y: .36, r: .26, c: '#D49A2A', s: .16,  e: .58, seed: 23 },
-    { x: .56, y: .70, r: .28, c: '#C77B6B', s: .36,  e: .78, seed: 37 },
-    { x: .22, y: .76, r: .22, c: '#C9B99A', s: .52,  e: .90, seed: 41 },
-    { x: .82, y: .72, r: .18, c: '#3B4A6B', s: .66,  e: 1.0, seed: 53 }
+    { x: .30, y: .46, r: .30, c: '#FF8161', s: 0.00, e: .38, seed: 11 },
+    { x: .68, y: .36, r: .26, c: '#FFAD89', s: .16,  e: .58, seed: 23 },
+    { x: .56, y: .70, r: .28, c: '#4AFFE5', s: .36,  e: .78, seed: 37 },
+    { x: .22, y: .76, r: .22, c: '#FFC1A6', s: .52,  e: .90, seed: 41 },
+    { x: .82, y: .72, r: .18, c: '#00B298', s: .66,  e: 1.0, seed: 53 }
   ].map(function (b) { b.wash = new VL.Wash(b.c, b.seed, { layers: 20, alpha: 0.042, variance: 0.3 }); return b; });
-  var flood = new VL.Wash('#B5451B', 77, { layers: 26, alpha: 0.1, variance: 0.12, edge: 0 });
+  var flood = new VL.Wash('#FF8161', 77, { layers: 26, alpha: 0.1, variance: 0.12, edge: 0 });
 
   var captions = ['wetting the paper', 'mixing burnt orange', 'adding a little more water', 'letting it bleed', 'blotting the edges', 'almost dry'];
   var loaded = false, skipped = false, p = 0, phase = 'build', t0 = performance.now(), ft0 = 0;
@@ -49,7 +49,7 @@
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.globalCompositeOperation = 'source-over';
     ctx.globalAlpha = 1;
-    ctx.fillStyle = '#F4EEE3';
+    ctx.fillStyle = '#FFF3EA';
     ctx.fillRect(0, 0, w, h);
     ctx.globalCompositeOperation = 'multiply';
     var base = Math.sqrt(w * h);
@@ -70,7 +70,7 @@
       flood.draw(ctx, w / 2, h / 2, far * (0.05 + 0.95 * VL.easeOut(ft)), 1);
       if (ft > 0.7) { // make sure the corners are covered
         ctx.globalAlpha = (ft - 0.7) / 0.3;
-        ctx.fillStyle = '#B5451B';
+        ctx.fillStyle = '#FF8161';
         ctx.fillRect(0, 0, w, h);
       }
     }
