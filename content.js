@@ -108,10 +108,12 @@ window.SITE = {
           ] },
         { id: "productspace", title: "Product Space", role: "Marketing Lead", org: "Product Space, UC San Diego", dates: "May 2025 to June 2026", year: "2026", color: "#FFAD89",
           line: "Account engagement up 200%.",
-          did: ["Designed a 10-week product marketing curriculum.", "Led recruitment marketing."],
+          did: ["Designed a 10-week product marketing curriculum.", "Led recruitment marketing, including the Campaign Launch flyer.", "Built community through fellow and senior events."],
           parts: [
-            { title: "Curriculum", description: "Go-to-market, product marketing, brand positioning.", src: "" },
-            { title: "Recruitment marketing", description: "The campaign behind the engagement lift.", src: "" }
+            { group: "Curriculum", title: "Lesson plan preview", description: "A small preview of the lesson plan, not the full deck. This is Lesson 4 of the 10-week curriculum I designed: go-to-market foundations, the marketing funnel, acquisition strategy and the PESO media model.", src: ["ps-lesson-01.jpg","ps-lesson-02.jpg","ps-lesson-03.jpg","ps-lesson-04.jpg","ps-lesson-05.jpg","ps-lesson-06.jpg","ps-lesson-07.jpg","ps-lesson-08.jpg","ps-lesson-09.jpg","ps-lesson-10.jpg"] },
+            { group: "Marketing", title: "Campaign Launch", description: "The flyer I made to promote our Product Space x Adwave Campaign Launch workshop, which walked members through how a campaign goes from ideation to launch.", src: "ps-campaign-launch.jpg" },
+            { group: "Community", title: "The fellows", description: "Hanging out with the fellows in LA. The people are the best part of Product Space.", src: "ps-fellows.jpg" },
+            { group: "Community", title: "The seniors", description: "Celebrating the Product Space seniors at graduation.", src: "ps-seniors.jpg" }
           ] },
         { id: "adwave", title: "Adwave", role: "Vice President", org: "Adwave (American Advertising Federation), UC San Diego", dates: "Sept 2025 to June 2026", year: "2026", color: "#4AFFE5",
           line: "Outreach 6 months faster, creative output up 16%.",
