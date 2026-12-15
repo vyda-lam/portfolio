@@ -139,6 +139,22 @@ window.SITE = {
             { title: "SEO and media", description: "Tagging, benchmarks and contacts.", src: "" }
           ] }
       ] }
+    ] },
+    { id: "classroom", title: "Classroom Projects", color: "#4AFFE5", groups: [
+      { id: "campaigns", title: "Campaign courses", projects: [
+        { id: "archer", title: "Archer: A Legacy That Lifts LA", role: "Team 9 strategist", org: "Archer Midnight x LA28, class project", dates: "Fall 2026", year: "2026", color: "#4AFFE5",
+          line: "A story linking 1932 to LA28 to Archer's Midnight.",
+          did: ["Built the story that connects 1932 to LA28 to Archer's Midnight.", "Developed the target market and three personas.", "Shaped the big idea and positioning."],
+          parts: [
+            { group: "The story", title: "Title slide", description: "Team 9: A Legacy That Lifts Los Angeles.", src: "archer-01.jpg" },
+            { group: "The story", title: "From 1932 to Midnight", description: "In 1932 LA hosted its first Games while extending 10th Street, later Olympic Boulevard, and became a car city. In 2028 the Games are a chance to rethink how LA moves, and this time the answer is not another road. It is Archer's Midnight.", src: ["archer-02.jpg", "archer-03.jpg", "archer-04.jpg", "archer-05.jpg"] },
+            { group: "The plan", title: "Research", description: "The challenge and the insight behind the campaign.", src: ["archer-06.jpg", "archer-07.jpg"] },
+            { group: "The plan", title: "Target market", description: "Three personas for LA riders.", src: ["archer-08.jpg", "archer-09.jpg", "archer-10.jpg", "archer-11.jpg"] },
+            { group: "The plan", title: "Big idea", description: "A Legacy That Lifts LA, and the positioning behind it.", src: ["archer-12.jpg", "archer-13.jpg"] },
+            { group: "The plan", title: "Activations", description: "See it, Believe it, Ride it.", src: ["archer-14.jpg", "archer-15.jpg", "archer-16.jpg", "archer-17.jpg", "archer-18.jpg", "archer-19.jpg", "archer-20.jpg"] },
+            { group: "The plan", title: "KPIs", description: "How we keep the relationship going and what we measure.", src: ["archer-21.jpg"] }
+          ] }
+      ] }
     ] }
   ],
 
