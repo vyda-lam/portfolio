@@ -89,9 +89,7 @@ window.SITE = {
           line: "Positioning and targeting recommendations.",
           did: ["Researched 800+ e-commerce brands.", "Turned the findings into positioning and targeting recommendations.", "Coordinated 2 projects."],
           parts: [
-            { title: "OutoftheBlue.ai", description: "Drive growth through data.", src: "ootb-01.jpg" },
-            { title: "Brand research", description: "800+ e-commerce brands.", src: "" },
-            { title: "Recommendations", description: "Positioning and targeting.", src: "" }
+            { title: "OutoftheBlue.ai", description: "The research and recommendations are under NDA, so I can't share them here. I'm happy to talk through my process and approach in conversation.", src: "ootb-01.jpg" }
           ] }
       ] }
     ] },
