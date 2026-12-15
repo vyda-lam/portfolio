@@ -77,8 +77,11 @@ window.SITE = {
           line: "Led to three more projects with the County.",
           did: ["Managed a five-person team.", "Built a 23,000-record dataset with Python and Stata."],
           parts: [
-            { title: "The dataset", description: "23,000 San Diego small businesses.", src: "" },
-            { title: "The team", description: "A five-person team in Python and Stata.", src: "" }
+            { title: "Overview and team", description: "Two project managers and four associates.", src: ["sdc-01.jpg", "sdc-02.jpg", "sdc-team.jpg"] },
+            { title: "Small business definition", description: "How the SBA defines a small business and what we tracked.", src: ["sdc-05.jpg", "sdc-06.jpg", "sdc-07.jpg"] },
+            { title: "Stata", description: "The dataset compiled in Stata, built to be easy to update.", src: ["sdc-09.jpg", "sdc-10.jpg"] },
+            { title: "Python", description: "A scraper that pulls small businesses by zip code.", src: ["sdc-12.jpg", "sdc-13.jpg", "sdc-14.jpg", "sdc-15.jpg"] },
+            { title: "Next steps", description: "Limitations and ideas for the County.", src: ["sdc-17.jpg", "sdc-18.jpg"] }
           ] }
       ] },
       { id: "startups", title: "Startups", projects: [
@@ -86,6 +89,7 @@ window.SITE = {
           line: "Positioning and targeting recommendations.",
           did: ["Researched 800+ e-commerce brands.", "Turned the findings into positioning and targeting recommendations.", "Coordinated 2 projects."],
           parts: [
+            { title: "OutoftheBlue.ai", description: "Drive growth through data.", src: "ootb-01.jpg" },
             { title: "Brand research", description: "800+ e-commerce brands.", src: "" },
             { title: "Recommendations", description: "Positioning and targeting.", src: "" }
           ] }
