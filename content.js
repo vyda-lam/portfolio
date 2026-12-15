@@ -103,10 +103,9 @@ window.SITE = {
           did: ["Led the website and social rebrand.", "Ran the largest recruitment cycle in club history."],
           parts: [
             { group: "Fall 2025 Recruitment: Unlock your Next Mission", title: "Instagram interface", description: "The campaign on our Instagram profile.", src: "tcg-fall-ig-video.mp4" },
-            { group: "Fall 2025 Recruitment: Unlock your Next Mission", title: "LinkedIn interface", description: "The campaign on our LinkedIn page.", src: "" },
             { group: "Fall 2025 Recruitment: Unlock your Next Mission", title: "Sample posts", description: "Recruitment posts, from the teasers to the timeline and event nights.", src: ["tcg-fall-01.jpg", "tcg-fall-02.jpg", "tcg-fall-03.jpg", "tcg-fall-04.jpg", "tcg-fall-05.jpg", "tcg-fall-06.jpg", "tcg-fall-07.jpg", "tcg-fall-08.jpg", "tcg-fall-09.jpg", "tcg-fall-10.jpg", "tcg-fall-11.jpg", "tcg-fall-12.jpg", "tcg-fall-13.jpg", "tcg-fall-14.jpg", "tcg-fall-15.jpg"] },
             { group: "Winter 2026 Recruitment: Choose your Evolution", title: "Instagram interface", description: "The campaign on our Instagram profile.", src: "" },
-            { group: "Winter 2026 Recruitment: Choose your Evolution", title: "LinkedIn interface", description: "The campaign on our LinkedIn page.", src: "" },
+            { group: "Winter 2026 Recruitment: Choose your Evolution", title: "LinkedIn interface", description: "The campaign on our LinkedIn page.", src: "tcg-winter-linkedin.jpg" },
             { group: "Winter 2026 Recruitment: Choose your Evolution", title: "Sample posts", description: "Whenever I told people I was in TCG, they asked, \"like the Pokemon trading card game?\" and I had to clarify that no, it is TCG. It got to the point where people asked to buy our I HEART TCG merch, so I decided to capitalize on the misunderstanding for recruitment.", src: ["tcg-winter-01.jpg", "tcg-winter-02.jpg", "tcg-winter-03.jpg", "tcg-winter-04.jpg", "tcg-winter-05.jpg", "tcg-winter-06.jpg", "tcg-winter-07.jpg"] }
           ] },
         { id: "productspace", title: "Product Space", role: "Marketing Lead", org: "Product Space, UC San Diego", dates: "May 2025 to June 2026", year: "2026", color: "#FFAD89",
@@ -132,15 +131,13 @@ window.SITE = {
           line: "Surveys, dashboards and fundraising messaging.",
           did: ["Designed stakeholder engagement surveys.", "Tracked KPIs including 8,000+ monthly web clicks and built donor dashboards.", "Drafted messaging and kept CRM tracking for fundraising."],
           parts: [
-            { title: "Surveys", description: "Stakeholder engagement surveys.", src: "" },
-            { title: "Dashboards", description: "KPIs and donor dashboards.", src: "" }
+            { title: "KIPP North Carolina", description: "External Affairs Intern.", src: "kipp-nc.png" }
           ] },
         { id: "kippf", title: "KIPP Foundation", role: "Marketing and Communications Intern", org: "KIPP Foundation", dates: "July 2023 to Oct 2023", year: "2023", color: "#89FFEE",
           line: "Resources, SEO and media contacts.",
           did: ["Organized resources, calendars and digital assets.", "Documented SEO tagging, benchmarks and journalist contacts."],
           parts: [
-            { title: "Organization", description: "Resources and digital assets.", src: "" },
-            { title: "SEO and media", description: "Tagging, benchmarks and contacts.", src: "" }
+            { title: "KIPP Foundation", description: "Marketing and Communications Intern.", src: "kipp-foundation.jpg" }
           ] }
       ] }
     ] },

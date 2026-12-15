@@ -51,7 +51,11 @@
     if (!m) return;
     function size() {
       var w = m.naturalWidth || m.videoWidth, h = m.naturalHeight || m.videoHeight;
-      if (w && h) { m.style.setProperty('--r', w + ' / ' + h); m.classList.add('is-sized'); }
+      if (w && h) {
+        m.style.setProperty('--r', w + ' / ' + h);
+        if (m.tagName === 'IMG' && w < 1000) m.style.setProperty('--cap', (w * 2) + 'px');   // small logos stay crisp
+        m.classList.add('is-sized');
+      }
     }
     if (m.tagName === 'VIDEO') {
       m.muted = true;
