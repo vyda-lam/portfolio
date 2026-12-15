@@ -31,7 +31,7 @@ window.SITE = {
     { name: "Ember", hex: "#F93200" }
   ],
 
-  featured: ["nfl", "att", "oerj", "triton", "ootb", "kippnc"],
+  featured: ["nfl", "att", "archer"],
 
   areas: [
     { id: "strategy", title: "Campaign Strategy", color: "#FF8161", groups: [
