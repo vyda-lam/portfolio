@@ -102,7 +102,7 @@ window.SITE = {
           line: "Rebrand, plus social engagement up 150%.",
           did: ["Led the website and social rebrand.", "Ran the largest recruitment cycle in club history."],
           parts: [
-            { group: "Fall 2025 Recruitment: Unlock your Next Mission", title: "Instagram interface", description: "The campaign on our Instagram profile.", src: "" },
+            { group: "Fall 2025 Recruitment: Unlock your Next Mission", title: "Instagram interface", description: "The campaign on our Instagram profile.", src: "tcg-fall-ig-video.mp4" },
             { group: "Fall 2025 Recruitment: Unlock your Next Mission", title: "LinkedIn interface", description: "The campaign on our LinkedIn page.", src: "" },
             { group: "Fall 2025 Recruitment: Unlock your Next Mission", title: "Sample posts", description: "Recruitment posts, from the teasers to the timeline and event nights.", src: ["tcg-fall-01.jpg", "tcg-fall-02.jpg", "tcg-fall-03.jpg", "tcg-fall-04.jpg", "tcg-fall-05.jpg", "tcg-fall-06.jpg", "tcg-fall-07.jpg", "tcg-fall-08.jpg", "tcg-fall-09.jpg", "tcg-fall-10.jpg", "tcg-fall-11.jpg", "tcg-fall-12.jpg", "tcg-fall-13.jpg", "tcg-fall-14.jpg", "tcg-fall-15.jpg"] },
             { group: "Winter 2026 Recruitment: Choose your Evolution", title: "Instagram interface", description: "The campaign on our Instagram profile.", src: "" },
