@@ -38,11 +38,31 @@
         (src.length > 1 ? '<div class="slides__nav"><button type="button" data-act="sprev" aria-label="Previous image">&larr;</button><span>1 / ' + src.length + '</span><button type="button" data-act="snext" aria-label="Next image">&rarr;</button></div>' : '') + '</div>';
     }
     var k = part.kind || kind(src);
-    if (k === 'image') return '<img class="art art--img" src="' + esc(src) + '" alt="' + alt + '">';
-    if (k === 'video') return '<video class="art art--img" src="' + esc(src) + '" controls playsinline></video>';
-    return '<iframe class="art art--frame" src="' + esc(src) + (k === 'pdf' && src.indexOf('#') < 0 ? '#view=FitH' : '') + '" title="' + alt + '" allowfullscreen loading="lazy"></iframe>';
+    if (k === 'image') return '<img class="art art--fit" src="' + esc(src) + '" alt="' + alt + '">';
+    if (k === 'video') return '<video class="art art--fit" src="' + esc(src) + '" autoplay muted controls playsinline></video>';
+    if (k !== 'pdf' && /(youtube\.com\/embed|player\.vimeo\.com)/.test(src) && !/autoplay=/.test(src)) src += (src.indexOf('?') < 0 ? '?' : '&') + 'autoplay=1&mute=1';
+    return '<iframe class="art art--frame" src="' + esc(src) + (k === 'pdf' && src.indexOf('#') < 0 ? '#view=FitH' : '') + '" title="' + alt + '" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>';
   }
 
+  // single images and videos: size the frame to the media's own proportions, so there are no side bars
+  function fit(stage) {
+    var m = stage.querySelector('.art--fit');
+    stage.classList.toggle('is-fit', !!m);
+    if (!m) return;
+    function size() {
+      var w = m.naturalWidth || m.videoWidth, h = m.naturalHeight || m.videoHeight;
+      if (w && h) { m.style.setProperty('--r', w + ' / ' + h); m.classList.add('is-sized'); }
+    }
+    if (m.tagName === 'VIDEO') {
+      m.muted = true;
+      m.addEventListener('loadedmetadata', size);
+      var go = m.play(); if (go && go.catch) go.catch(function () {});
+      if (m.readyState >= 1) size();
+    } else {
+      m.addEventListener('load', size);
+      if (m.complete) size();
+    }
+  }
   function render() {
     var e = VL.projects[cur.i], p = e.p;
     studio.innerHTML =
@@ -63,6 +83,7 @@
     k = (k + n) % n; cur.part = k;
     var stage = document.getElementById('stage');
     stage.innerHTML = artifact(p.parts[k], p);
+    fit(stage);
     stage.classList.remove('is-in'); void stage.offsetWidth; stage.classList.add('is-in');
     document.getElementById('vNow').textContent = (k + 1) + ' / ' + n + '  ' + (p.parts[k].group ? p.parts[k].group.split(':')[0] + ': ' : '') + p.parts[k].title;
     studio.querySelectorAll('.part').forEach(function (li, i) { li.classList.toggle('is-active', i === k); });
