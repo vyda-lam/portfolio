@@ -141,17 +141,26 @@ window.SITE = {
     ] },
     { id: "classroom", title: "Classroom Projects", color: "#4AFFE5", groups: [
       { id: "campaigns", title: "Campaign courses", projects: [
-        { id: "archer", title: "Archer: A Legacy That Lifts LA", role: "Team 9 strategist", org: "Archer Midnight x LA28, class project", dates: "Fall 2026", year: "2026", color: "#4AFFE5",
-          line: "A story linking 1932 to LA28 to Archer's Midnight.",
+        { id: "archer", title: "Archer: A Legacy That Lifts LA", role: "Marketing strategist", org: "Archer Midnight x LA28, class project", dates: "Fall 2026", year: "2026", color: "#4AFFE5",
+          line: "1st place. We get to work closely with Archer's team and Infinity Marketing.",
           did: ["Built the story that connects 1932 to LA28 to Archer's Midnight.", "Developed the target market and three personas.", "Shaped the big idea and positioning."],
           parts: [
-            { group: "The story", title: "Title slide", description: "Team 9: A Legacy That Lifts Los Angeles.", src: "archer-01.jpg" },
+            { group: "The story", title: "Title slide", description: "Team 9: A Legacy That Lifts Los Angeles. We won first place, and we get to work closely with Archer's team and Infinity Marketing.", src: "archer-01.jpg" },
             { group: "The story", title: "From 1932 to Midnight", description: "In 1932 LA hosted its first Games while extending 10th Street, later Olympic Boulevard, and became a car city. In 2028 the Games are a chance to rethink how LA moves, and this time the answer is not another road. It is Archer's Midnight.", src: ["archer-02.jpg", "archer-03.jpg", "archer-04.jpg", "archer-05.jpg"] },
             { group: "The plan", title: "Research", description: "The challenge and the insight behind the campaign.", src: ["archer-06.jpg", "archer-07.jpg"] },
             { group: "The plan", title: "Target market", description: "Three personas for LA riders.", src: ["archer-08.jpg", "archer-09.jpg", "archer-10.jpg", "archer-11.jpg"] },
             { group: "The plan", title: "Big idea", description: "A Legacy That Lifts LA, and the positioning behind it.", src: ["archer-12.jpg", "archer-13.jpg"] },
             { group: "The plan", title: "Activations", description: "See it, Believe it, Ride it.", src: ["archer-14.jpg", "archer-15.jpg", "archer-16.jpg", "archer-17.jpg", "archer-18.jpg", "archer-19.jpg", "archer-20.jpg"] },
             { group: "The plan", title: "KPIs", description: "How we keep the relationship going and what we measure.", src: ["archer-21.jpg"] }
+          ] },
+        { id: "earthmeal", title: "EarthMeal: Earth Day Campaign", role: "Marketing strategist", org: "EarthMeal, GSBA 528 class project", dates: "Fall 2026", year: "2026", color: "#00B298",
+          line: "A winning Earth Day event and social campaign.",
+          did: ["Built an Earth Day event, social campaign and KPI plan with a team of five."],
+          parts: [
+            { title: "Overview", description: "Our group won with BYOB: Bring Your Own Bowl.", src: ["earthmeal-01.jpg"] },
+            { title: "The event", description: "A free yoga flow with CorePower and a breakfast bar where you bring the bowl.", src: ["earthmeal-02.jpg", "earthmeal-03.jpg", "earthmeal-04.jpg"] },
+            { title: "Social campaign", description: "Three phases: before, during and after the event.", src: ["earthmeal-05.jpg", "earthmeal-06.jpg", "earthmeal-07.jpg", "earthmeal-08.jpg", "earthmeal-09.jpg", "earthmeal-10.jpg", "earthmeal-11.jpg"] },
+            { title: "Measuring success", description: "Five KPIs and the risks to plan for.", src: ["earthmeal-12.jpg", "earthmeal-13.jpg"] }
           ] }
       ] }
     ] }
