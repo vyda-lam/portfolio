@@ -4,19 +4,51 @@
   var S = window.SITE, VL = window.VL, esc = VL.esc;
   var main = document.getElementById('projMain'), studio = document.getElementById('studio');
 
-  S.areas.forEach(function (a, ai) {
+  // starred projects show first; the rest wait behind a "See more projects" button
+  var hasStar = false;
+  S.areas.forEach(function (a) { a.groups.forEach(function (g) { g.projects.forEach(function (p) { if (p.star) hasStar = true; }); }); });
+  S.areas.forEach(function (a) {
     var sec = document.createElement('section');
     sec.className = 'area'; sec.id = a.id;
-    sec.innerHTML = '<h2 class="area__t"><span>0' + (ai + 1) + '</span>' + esc(a.title) + '</h2>';
+    sec.innerHTML = '<h2 class="area__t"><span></span>' + esc(a.title) + '</h2>';
+    var secStar = false;
     a.groups.forEach(function (g) {
       var box = document.createElement('div'); box.className = 'group';
       box.innerHTML = '<h3 class="group__t">' + esc(g.title) + '</h3>';
-      var rows = document.createElement('div'); rows.className = 'rows';
-      g.projects.forEach(function (p) { rows.appendChild(VL.rowEl({ p: p, area: a, group: g }, { line: true })); });
+      var rows = document.createElement('div'), boxStar = false; rows.className = 'rows';
+      g.projects.forEach(function (p) {
+        var r = VL.rowEl({ p: p, area: a, group: g }, { line: true });
+        if (hasStar && !p.star) r.classList.add('is-more'); else boxStar = true;
+        rows.appendChild(r);
+      });
+      if (hasStar && !boxStar) box.classList.add('is-more'); else secStar = true;
       box.appendChild(rows); sec.appendChild(box);
     });
+    if (hasStar && !secStar) sec.classList.add('is-more');
     main.appendChild(sec);
   });
+  function renumber() {   // section numbers follow what is visible
+    var n = 0;
+    main.querySelectorAll('.area').forEach(function (sec) {
+      if (getComputedStyle(sec).display === 'none') return;
+      sec.querySelector('.area__t span').textContent = '0' + (++n);
+    });
+  }
+  var moreCount = main.querySelectorAll('.row.is-more').length;
+  if (moreCount) {
+    var wrap = document.createElement('p'); wrap.className = 'seemore';
+    var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'btn btn--ghost'; btn.setAttribute('aria-expanded', 'false');
+    btn.textContent = 'See more projects (' + moreCount + ')';
+    btn.addEventListener('click', function () {
+      var on = main.classList.toggle('show-all');
+      btn.setAttribute('aria-expanded', on ? 'true' : 'false');
+      btn.textContent = on ? 'Show fewer projects' : 'See more projects (' + moreCount + ')';
+      renumber();
+      if (!on) main.scrollIntoView({ block: 'start' });
+    });
+    wrap.appendChild(btn); main.appendChild(wrap);
+  }
+  renumber();
 
   var cur = null, pushed = false, lastClick = null, lastFocus = null;
   document.addEventListener('pointerdown', function (e) { lastClick = { x: e.clientX, y: e.clientY }; }, true);
@@ -83,7 +115,7 @@
       '<header class="studio__top"><button type="button" class="back" data-act="close">&larr; Back</button><span class="crumbs">' + esc(e.area.title) + '</span></header>' +
       '<div class="studio__body"><section class="viewer"><div class="viewer__stage" id="stage"></div>' +
       '<div class="viewer__bar"><button type="button" data-act="prev" aria-label="Previous part">&larr;</button><span id="vNow"></span><button type="button" data-act="next" aria-label="Next part">&rarr;</button></div></section>' +
-      '<aside class="notes"><p class="notes__org">' + esc(p.org) + ' &middot; ' + esc(p.dates) + '</p><h2 id="stTitle">' + esc(p.title) + '</h2><p class="notes__role">' + esc(p.role) + '</p>' +
+      '<aside class="notes"><p class="notes__org">' + esc(p.org) + ' &middot; ' + esc(p.dates) + '</p><h2 id="stTitle">' + esc(p.title) + (p.star ? VL.star('star--title') : '') + '</h2><p class="notes__role">' + esc(p.role) + '</p>' +
       '<h3 class="label">What I did</h3><ul class="did">' + p.did.map(function (d) { return '<li>' + esc(d) + '</li>'; }).join('') + '</ul>' +
       '<h3 class="label">In the viewer</h3><ol class="parts">' + p.parts.map(function (pt, k) {
         var head = (pt.group && (k === 0 || p.parts[k - 1].group !== pt.group)) ? '<li class="part-group">' + esc(pt.group) + '</li>' : '';

@@ -12,7 +12,7 @@ window.SITE = {
   email: "vnlam@usc.edu",
   linkedin: "https://www.linkedin.com/in/vyda-lam",
   phone: "",
-  resumeUrl: "",
+  resumeUrl: "Vyda_Lam_Resume.pdf",
   showHints: true,   // false hides the "artifact goes here" notes
 
   nav: [
@@ -36,7 +36,7 @@ window.SITE = {
   areas: [
     { id: "strategy", title: "Campaign Strategy", color: "#FF8161", groups: [
       { id: "nsac", title: "National Student Advertising Competition", projects: [
-        { id: "nfl", title: "NFL: Play for More", role: "Executive Strategist", org: "National Football League", dates: "Sept 2025 to May 2026", year: "2026", color: "#FF8161",
+        { id: "nfl", star: true, title: "NFL: Play for More", role: "Executive Strategist", org: "National Football League", dates: "Sept 2025 to May 2026", year: "2026", color: "#FF8161",
           line: "1st at District 15, 7th of 103 nationally.",
           did: ["Executive strategist on an eight-month campaign.", "Condensed the plan into a presentation for the NFL Marketing C-Suite."],
           parts: [
@@ -48,7 +48,7 @@ window.SITE = {
             { title: "Media and budget", description: "Channels, timeline and a $10M budget.", src: ["nfl-10.jpg", "nfl-11.jpg", "nfl-12.jpg"] },
             { title: "Goals", description: "Objectives, targets and measurement.", src: ["nfl-13.jpg"] }
           ] },
-        { id: "att", title: "AT&T", role: "Creative Strategist", org: "AT&T", dates: "Sept 2024 to April 2025", year: "2025", color: "#FFC1A6",
+        { id: "att", star: true, title: "AT&T", role: "Creative Strategist", org: "AT&T", dates: "Sept 2024 to April 2025", year: "2025", color: "#FFC1A6",
           line: "2nd at District 15.",
           did: ["Made the \"I know a guy, who knows a guy\" video.", "Analyzed 500+ consumer responses.", "Presented the 20-minute pitch."],
           parts: [
@@ -96,8 +96,8 @@ window.SITE = {
 
     { id: "leadership", title: "Leadership", color: "#F93200", groups: [
       { id: "orgs", title: "Student organizations", projects: [
-        { id: "triton", title: "Triton Consulting Group", role: "VP of Marketing", org: "Triton Consulting Group", dates: "Jan 2024 to June 2026", year: "2026", color: "#FF8161",
-          line: "Rebrand, plus social engagement up 150%.",
+        { id: "triton", star: true, title: "Triton Consulting Group", role: "VP of Marketing", org: "Triton Consulting Group", dates: "Jan 2024 to June 2026", year: "2026", color: "#FF8161",
+          line: "Rebrand, plus turnout up 150%.",
           did: ["Led the website and social rebrand.", "Ran the largest recruitment cycle in club history."],
           parts: [
             { group: "Fall 2025 Recruitment: Unlock your Next Mission", title: "Instagram interface", description: "The campaign on our Instagram profile.", src: "tcg-fall-ig-video.mp4" },
@@ -117,10 +117,11 @@ window.SITE = {
           ] },
         { id: "adwave", title: "Adwave", role: "Vice President", org: "Adwave (American Advertising Federation), UC San Diego", dates: "Sept 2025 to June 2026", year: "2026", color: "#4AFFE5",
           line: "Outreach 6 months faster, creative output up 16%.",
-          did: ["Managed partnerships and external communications.", "Planned a Super Bowl Ad Watch and a flag football scrimmage for 35 members."],
+          did: ["Managed partnerships and external communications, including a joint workshop with Product Space.", "Planned a Super Bowl Ad Watch and a flag football scrimmage for 35 members.", "Organized our team trip to nationals in Texas."],
           parts: [
-            { title: "Partnerships", description: "Outreach and external communications.", src: "" },
-            { title: "Events", description: "Super Bowl Ad Watch and flag football.", src: "" }
+            { title: "Partnerships", description: "A joint Campaign Launch workshop with Product Space. It was a collaboration between two clubs, and I helped plan and promote it.", src: "ps-campaign-launch.jpg" },
+            { title: "Flag football bonding", description: "I planned a flag football event so the team could learn the fundamentals of football by playing it. It made our campaign better and brought the team closer.", src: "adwave-flag-football.jpg" },
+            { title: "NSAC nationals", description: "I organized our trip to Texas to compete at nationals.", src: ["nsac-01.jpg", "nsac-02.jpg", "nsac-03.jpg"] }
           ] }
       ] }
     ] },
@@ -143,7 +144,7 @@ window.SITE = {
     ] },
     { id: "classroom", title: "Classroom Projects", color: "#4AFFE5", groups: [
       { id: "campaigns", title: "Campaign courses", projects: [
-        { id: "archer", title: "Archer: A Legacy That Lifts LA", role: "Marketing strategist", org: "Archer Midnight x LA28, class project", dates: "Fall 2026", year: "2026", color: "#4AFFE5",
+        { id: "archer", star: true, title: "Archer: A Legacy That Lifts LA", role: "Marketing strategist", org: "Archer Midnight x LA28, class project", dates: "Fall 2026", year: "2026", color: "#4AFFE5",
           line: "1st place. We get to work closely with Archer's team and Infinity Marketing.",
           did: ["Built the story that connects 1932 to LA28 to Archer's Midnight.", "Developed the target market and three personas.", "Shaped the big idea and positioning."],
           parts: [

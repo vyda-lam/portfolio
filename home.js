@@ -63,7 +63,7 @@
       '<div class="deck__stage">' + items.map(function (p, i) {
         var img = coverOf(p);
         return '<a class="deck__card" href="projects.html#/' + esc(p.id) + '" style="--c:' + esc(p.color) + '" aria-label="' + esc(p.title) + '">' +
-          (img ? '<img src="' + esc(img) + '" alt="" draggable="false">' : '<span class="deck__ph">' + esc(p.title) + '</span>') + '</a>';
+          (img ? '<img src="' + esc(img) + '" alt="" draggable="false">' : '<span class="deck__ph">' + esc(p.title) + '</span>') + (p.star ? VL.star('star--card') : '') + '</a>';
       }).join('') + '</div>' +
       '<a class="deck__cap" href="#"><span class="deck__t"></span><span class="deck__r"></span><span class="deck__l"></span></a>' +
       '<div class="deck__ctl"><button type="button" class="deck__btn" data-d="-1" aria-label="Previous project">&larr;</button>' +

@@ -243,3 +243,16 @@ video.art--fit { background: #000; }
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
   .rise { opacity: 1; }
 }
+
+/* hand-drawn star stickers (starred projects) + "see more" */
+.star { display: inline-block; width: 1.5em; height: 1.5em; vertical-align: -.3em; margin-left: .35em; transform: rotate(-12deg); overflow: visible; filter: drop-shadow(0 1px 1px rgba(59,22,8,.25)); }
+.star__bg { fill: #fff; stroke: #fff; stroke-width: 6; stroke-linejoin: round; }
+.star__fg { fill: var(--brush, #FF8161); stroke: var(--ink); stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+.star__shine { fill: none; stroke: #fff; stroke-width: 1.6; stroke-linecap: round; opacity: .85; }
+.star--row { width: 1.15em; height: 1.15em; }
+.star--title { width: .7em; height: .7em; vertical-align: .05em; margin-left: .25em; }
+.star--card { position: absolute; top: -16px; right: -14px; width: 54px; height: 54px; margin: 0; z-index: 3; transform: rotate(14deg); }
+.deck__card { overflow: visible; }
+.deck__card img { border-radius: 12px; }
+.proj:not(.show-all) .is-more { display: none; }
+.seemore { margin: 2.2rem 0 0; }
