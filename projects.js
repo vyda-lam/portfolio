@@ -47,6 +47,15 @@
   // single images and videos: size the frame to the media's own proportions, so there are no side bars
   function fit(stage) {
     var m = stage.querySelector('.art--fit');
+    var box = stage.querySelector('.art--slides');
+    if (box) {   // slideshows: every slide keeps its own shape and edges too
+      stage.classList.add('is-fit');
+      box.querySelectorAll('img').forEach(function (im) {
+        function sz() { if (im.naturalWidth) { im.style.setProperty('--r', im.naturalWidth + ' / ' + im.naturalHeight); im.classList.add('is-sized'); } }
+        if (im.complete) sz(); else im.addEventListener('load', sz);
+      });
+      return;
+    }
     stage.classList.toggle('is-fit', !!m);
     if (!m) return;
     function size() {
