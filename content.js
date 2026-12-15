@@ -107,7 +107,7 @@ window.SITE = {
             { group: "Fall 2025 Recruitment: Unlock your Next Mission", title: "Sample posts", description: "Recruitment posts, from the teasers to the timeline and event nights.", src: ["tcg-fall-01.jpg", "tcg-fall-02.jpg", "tcg-fall-03.jpg", "tcg-fall-04.jpg", "tcg-fall-05.jpg", "tcg-fall-06.jpg", "tcg-fall-07.jpg", "tcg-fall-08.jpg", "tcg-fall-09.jpg", "tcg-fall-10.jpg", "tcg-fall-11.jpg", "tcg-fall-12.jpg", "tcg-fall-13.jpg", "tcg-fall-14.jpg", "tcg-fall-15.jpg"] },
             { group: "Winter 2026 Recruitment: Choose your Evolution", title: "Instagram interface", description: "The campaign on our Instagram profile.", src: "" },
             { group: "Winter 2026 Recruitment: Choose your Evolution", title: "LinkedIn interface", description: "The campaign on our LinkedIn page.", src: "" },
-            { group: "Winter 2026 Recruitment: Choose your Evolution", title: "Sample posts", description: "A few of the posts I made.", src: "" }
+            { group: "Winter 2026 Recruitment: Choose your Evolution", title: "Sample posts", description: "Whenever I told people I was in TCG, they asked, \"like the Pokemon trading card game?\" and I had to clarify that no, it is TCG. It got to the point where people asked to buy our I HEART TCG merch, so I decided to capitalize on the misunderstanding for recruitment.", src: ["tcg-winter-01.jpg", "tcg-winter-02.jpg", "tcg-winter-03.jpg", "tcg-winter-04.jpg", "tcg-winter-05.jpg", "tcg-winter-06.jpg", "tcg-winter-07.jpg"] }
           ] },
         { id: "productspace", title: "Product Space", role: "Marketing Lead", org: "Product Space, UC San Diego", dates: "May 2025 to June 2026", year: "2026", color: "#FFAD89",
           line: "Account engagement up 200%.",
