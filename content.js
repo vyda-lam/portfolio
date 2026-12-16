@@ -38,7 +38,7 @@ window.SITE = {
       { id: "nsac", title: "National Student Advertising Competition", projects: [
         { id: "nfl", star: true, title: "NFL: Play for More", role: "Executive Strategist", org: "National Football League", dates: "Sept 2025 to May 2026", year: "2026", color: "#FF8161",
           line: "1st at District 15, 7th of 103 nationally.",
-          did: ["Executive strategist on an eight-month campaign.", "Condensed the plan into a presentation for the NFL Marketing C-Suite."],
+          strategy: "Organized four teams' work into 4 segmentations, 3 sub-themes and one collective message: Play for More.", result: "1st at District 15, UCSD's first ever, and 7th of 103 teams nationally.", did: ["Executive strategist on an eight-month campaign.", "Condensed the plan into a presentation for the NFL Marketing C-Suite."],
           parts: [
             { title: "Problem and opportunity", description: "The cover, the problem and the opportunity.", src: ["nfl-01.jpg", "nfl-02.jpg", "nfl-03.jpg"] },
             { title: "People and insight", description: "Personas, barriers and the strategy.", src: ["nfl-04.jpg", "nfl-05.jpg"] },
@@ -50,7 +50,7 @@ window.SITE = {
           ] },
         { id: "att", star: true, title: "AT&T", role: "Creative Strategist", org: "AT&T", dates: "Sept 2024 to April 2025", year: "2025", color: "#FFC1A6",
           line: "2nd at District 15.",
-          did: ["Made the \"I know a guy, who knows a guy\" video.", "Analyzed 500+ consumer responses.", "Presented the 20-minute pitch."],
+          audience: "Gen Z.", strategy: "Combined 500+ consumer surveys with secondary research on the telecom industry to ideate 18+ deliverables across experiential, social, out-of-home and PR.", result: "2nd at District 15 after a 20-minute pitch to industry professionals.", did: ["Made the \"I know a guy, who knows a guy\" video.", "Analyzed 500+ consumer responses.", "Presented the 20-minute pitch."],
           parts: [
             { title: "Cover", description: "Connecting Changes Everything, Team 556.", src: "att-01.jpg" },
             { title: "Executive summary", description: "The campaign idea for Gen Z.", src: "att-03.jpg" },
@@ -58,7 +58,7 @@ window.SITE = {
           ] },
         { id: "tide", title: "Tide", role: "Strategy Analyst", org: "Tide", dates: "Sept 2023 to April 2024", year: "2024", color: "#FFAD89",
           line: "3rd at District 15.",
-          did: ["Ran the survey and interpreted the results: 500 responses, crosstabulated.", "Ran copy testing on 10+ campaign activations.", "Hosted 15 user-testing interviews."],
+          strategy: "Surveyed 500 people, interviewed 15 and copy tested 10+ activations to shape the campaign.", result: "3rd at District 15. Copy-test scores moved from under 5 to over 8 out of 10.", did: ["Ran the survey and interpreted the results: 500 responses, crosstabulated.", "Ran copy testing on 10+ campaign activations.", "Hosted 15 user-testing interviews."],
           parts: [
             { title: "Care on Cold", description: "The campaign: Be the Ripple of Change.", src: ["tide-01.jpg", "tide-02.jpg"] },
             { title: "Survey findings", description: "83% of Tide users feel positively about the brand, but 76% don't know every Tide product works in cold water.", src: ["tide-03.jpg", "tide-04.jpg"] },
@@ -75,7 +75,7 @@ window.SITE = {
       { id: "public", title: "Public sector", projects: [
         { id: "oerj", title: "San Diego small business dataset", role: "Project Manager", org: "San Diego County Office of Equity and Racial Justice", dates: "Jan 2025 to Mar 2025", year: "2025", color: "#00B298",
           line: "Led to three more projects with the County.",
-          did: ["Managed a five-person team.", "Built a 23,000-record dataset with Python and Stata."],
+          goal: "Support go-to-market strategy for the County Office of Equity and Racial Justice.", audience: "The County Office of Equity and Racial Justice.", strategy: "Built a Python scraper and a Stata dataset of San Diego small businesses.", result: "A 23,000-record dataset and three more projects with the County.", did: ["Managed a five-person team.", "Built a 23,000-record dataset with Python and Stata."],
           parts: [
             { title: "Overview and team", description: "Two project managers and four associates.", src: ["sdc-01.jpg", "sdc-02.jpg", "sdc-team.jpg"] },
             { title: "Small business definition", description: "How the SBA defines a small business and what we tracked.", src: ["sdc-05.jpg", "sdc-06.jpg", "sdc-07.jpg"] },
@@ -98,7 +98,7 @@ window.SITE = {
       { id: "orgs", title: "Student organizations", projects: [
         { id: "triton", star: true, title: "Triton Consulting Group", role: "VP of Marketing", org: "Triton Consulting Group", dates: "Jan 2024 to June 2026", year: "2026", color: "#FF8161",
           line: "Rebrand, plus turnout up 150%.",
-          did: ["Led the website and social rebrand.", "Ran the largest recruitment cycle in club history."],
+          strategy: "Used attendee feedback to guide the website and social rebrand and the recruitment campaigns.", result: "The largest recruitment cycle in club history.", did: ["Led the website and social rebrand.", "Ran the largest recruitment cycle in club history."],
           parts: [
             { group: "Fall 2025 Recruitment: Unlock your Next Mission", title: "Instagram interface", description: "The campaign on our Instagram profile.", src: "tcg-fall-ig-video.mp4" },
             { group: "Fall 2025 Recruitment: Unlock your Next Mission", title: "Sample posts", description: "Recruitment posts, from the teasers to the timeline and event nights.", src: ["tcg-fall-01.jpg", "tcg-fall-02.jpg", "tcg-fall-03.jpg", "tcg-fall-04.jpg", "tcg-fall-05.jpg", "tcg-fall-06.jpg", "tcg-fall-07.jpg", "tcg-fall-08.jpg", "tcg-fall-09.jpg", "tcg-fall-10.jpg", "tcg-fall-11.jpg", "tcg-fall-12.jpg", "tcg-fall-13.jpg", "tcg-fall-14.jpg", "tcg-fall-15.jpg"] },
@@ -108,7 +108,7 @@ window.SITE = {
           ] },
         { id: "productspace", title: "Product Space", role: "Marketing Lead", org: "Product Space, UC San Diego", dates: "May 2025 to June 2026", year: "2026", color: "#FFAD89",
           line: "Account engagement up 200%.",
-          did: ["Designed a 10-week product marketing curriculum.", "Led recruitment marketing, including the Campaign Launch flyer.", "Built community through fellow and senior events."],
+          strategy: "Taught go-to-market strategy, product marketing and brand positioning in a 10-week curriculum.", result: "@productspaceatucsd engagement up 200%.", did: ["Designed a 10-week product marketing curriculum.", "Led recruitment marketing, including the Campaign Launch flyer.", "Built community through fellow and senior events."],
           parts: [
             { group: "Curriculum", title: "Lesson plan preview", description: "A small preview of the lesson plan, not the full deck. This is Lesson 4 of the 10-week curriculum I designed: go-to-market foundations, the marketing funnel, acquisition strategy and the PESO media model.", src: ["ps-lesson-01.jpg","ps-lesson-02.jpg","ps-lesson-03.jpg","ps-lesson-04.jpg","ps-lesson-05.jpg","ps-lesson-06.jpg","ps-lesson-07.jpg","ps-lesson-08.jpg","ps-lesson-09.jpg","ps-lesson-10.jpg"] },
             { group: "Marketing", title: "Campaign Launch", description: "The flyer I made to promote our Product Space x Adwave Campaign Launch workshop, which walked members through how a campaign goes from ideation to launch.", src: "ps-campaign-launch.jpg" },
@@ -117,7 +117,7 @@ window.SITE = {
           ] },
         { id: "adwave", title: "Adwave", role: "Vice President", org: "Adwave (American Advertising Federation), UC San Diego", dates: "Sept 2025 to June 2026", year: "2026", color: "#4AFFE5",
           line: "Outreach 6 months faster, creative output up 16%.",
-          did: ["Managed partnerships and external communications, including a joint workshop with Product Space.", "Planned a Super Bowl Ad Watch and a flag football scrimmage for 35 members.", "Organized our team trip to nationals in Texas."],
+          goal: "Strengthen recruitment and brand awareness.", strategy: "Used partnerships and events, like a Super Bowl Ad Watch and flag football, to build the team and the brand.", result: "Outreach accelerated by 6 months and final creative ad deliverables up 16%.", did: ["Managed partnerships and external communications, including a joint workshop with Product Space.", "Planned a Super Bowl Ad Watch and a flag football scrimmage for 35 members.", "Organized our team trip to nationals in Texas."],
           parts: [
             { title: "Partnerships", description: "A joint Campaign Launch workshop with Product Space. It was a collaboration between two clubs, and I helped plan and promote it.", src: "ps-campaign-launch.jpg" },
             { title: "Flag football bonding", description: "I planned a flag football event so the team could learn the fundamentals of football by playing it. It made our campaign better and brought the team closer.", src: "adwave-flag-football.jpg" },
@@ -130,7 +130,7 @@ window.SITE = {
       { id: "edu", title: "Education nonprofits", projects: [
         { id: "kippnc", title: "KIPP North Carolina", role: "External Affairs Intern", org: "KIPP North Carolina Public Schools", dates: "July 2024 to Oct 2024", year: "2024", color: "#00B298",
           line: "Surveys, dashboards and fundraising messaging.",
-          did: ["Designed stakeholder engagement surveys.", "Tracked KPIs including 8,000+ monthly web clicks and built donor dashboards.", "Drafted messaging and kept CRM tracking for fundraising."],
+          strategy: "Used stakeholder survey results to inform communications strategy.", result: "Tracked 8,000+ monthly web clicks in Google Analytics.", did: ["Designed stakeholder engagement surveys.", "Tracked KPIs including 8,000+ monthly web clicks and built donor dashboards.", "Drafted messaging and kept CRM tracking for fundraising."],
           parts: [
             { title: "KIPP North Carolina", description: "External Affairs Intern.", src: "kipp-nc.png" }
           ] },
@@ -146,7 +146,7 @@ window.SITE = {
       { id: "campaigns", title: "Campaign courses", projects: [
         { id: "archer", star: true, title: "Archer: A Legacy That Lifts LA", role: "Marketing strategist", org: "Archer Midnight x LA28, class project", dates: "Fall 2026", year: "2026", color: "#4AFFE5",
           line: "1st place. We get to work closely with Archer's team and Infinity Marketing.",
-          did: ["Built the story that connects 1932 to LA28 to Archer's Midnight.", "Developed the target market and three personas.", "Shaped the big idea and positioning."],
+          goal: "Rethink how LA moves for the 2028 Games.", audience: "LA riders.", strategy: "Tell the story from 1932 to LA28 and into Archer's Midnight, with activations built around See it, Believe it, Ride it.", result: "1st place, and we get to work closely with Archer's team and Infinity Marketing.", did: ["Built the story that connects 1932 to LA28 to Archer's Midnight.", "Developed the target market and three personas.", "Shaped the big idea and positioning."],
           parts: [
             { group: "The story", title: "Title slide", description: "Team 9: A Legacy That Lifts Los Angeles. We won first place, and we get to work closely with Archer's team and Infinity Marketing.", src: "archer-01.jpg" },
             { group: "The story", title: "From 1932 to Midnight", description: "In 1932 LA hosted its first Games while extending 10th Street, later Olympic Boulevard, and became a car city. In 2028 the Games are a chance to rethink how LA moves, and this time the answer is not another road. It is Archer's Midnight.", src: ["archer-02.jpg", "archer-03.jpg", "archer-04.jpg", "archer-05.jpg"] },
@@ -158,7 +158,7 @@ window.SITE = {
           ] },
         { id: "earthmeal", title: "EarthMeal: Earth Day Campaign", role: "Marketing strategist", org: "EarthMeal, GSBA 528 class project", dates: "Fall 2026", year: "2026", color: "#00B298",
           line: "A winning Earth Day event and social campaign.",
-          did: ["Built an Earth Day event, social campaign and KPI plan with a team of five."],
+          result: "Our group won with BYOB: Bring Your Own Bowl.", did: ["Built an Earth Day event, social campaign and KPI plan with a team of five."],
           parts: [
             { title: "Overview", description: "Our group won with BYOB: Bring Your Own Bowl.", src: ["earthmeal-01.jpg"] },
             { title: "The event", description: "A free yoga flow with CorePower and a breakfast bar where you bring the bowl.", src: ["earthmeal-02.jpg", "earthmeal-03.jpg", "earthmeal-04.jpg"] },

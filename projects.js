@@ -77,6 +77,13 @@
   }
 
   // single images and videos: size the frame to the media's own proportions, so there are no side bars
+  // short case study lines (Goal, Audience, Strategy, Result, Learned); a line only shows when it has text
+  var CASE = [['goal', 'Goal'], ['audience', 'Audience'], ['strategy', 'Strategy'], ['result', 'Result'], ['learned', 'What I learned']];
+  function caseHTML(p) {
+    var rows = CASE.filter(function (c) { return p[c[0]]; });
+    if (!rows.length) return '';
+    return '<h3 class="label">The case</h3><dl class="case">' + rows.map(function (c) { return '<dt>' + c[1] + '</dt><dd>' + esc(p[c[0]]) + '</dd>'; }).join('') + '</dl>';
+  }
   function fit(stage) {
     var m = stage.querySelector('.art--fit');
     var box = stage.querySelector('.art--slides');
@@ -117,6 +124,7 @@
       '<div class="viewer__bar"><button type="button" data-act="prev" aria-label="Previous part">&larr;</button><span id="vNow"></span><button type="button" data-act="next" aria-label="Next part">&rarr;</button></div></section>' +
       '<aside class="notes"><p class="notes__org">' + esc(p.org) + ' &middot; ' + esc(p.dates) + '</p><h2 id="stTitle">' + esc(p.title) + (p.star ? VL.star('star--title') : '') + '</h2><p class="notes__role">' + esc(p.role) + '</p>' +
       '<h3 class="label">What I did</h3><ul class="did">' + p.did.map(function (d) { return '<li>' + esc(d) + '</li>'; }).join('') + '</ul>' +
+      caseHTML(p) +
       '<h3 class="label">In the viewer</h3><ol class="parts">' + p.parts.map(function (pt, k) {
         var head = (pt.group && (k === 0 || p.parts[k - 1].group !== pt.group)) ? '<li class="part-group">' + esc(pt.group) + '</li>' : '';
         return head + '<li class="part" data-i="' + k + '"><button type="button" class="part__btn" data-act="part" data-i="' + k + '"><span class="part__num">' + (k + 1) + '</span>' + esc(pt.title) + '</button><p class="part__d">' + esc(pt.description) + '</p></li>';

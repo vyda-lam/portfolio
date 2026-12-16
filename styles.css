@@ -256,3 +256,7 @@ video.art--fit { background: #000; }
 .deck__card img { border-radius: 12px; }
 .proj:not(.show-all) .is-more { display: none; }
 .seemore { margin: 2.2rem 0 0; }
+
+.case { display: grid; grid-template-columns: auto 1fr; gap: .45rem 1rem; margin: 0; font-size: .95rem; line-height: 1.45; }
+.case dt { color: var(--soft); font-weight: 600; white-space: nowrap; }
+.case dd { margin: 0; }
