@@ -7,7 +7,7 @@
    ========================================================================== */
 window.SITE = {
   name: "Vyda Lam",
-  tagline: "Marketing strategist studying why people choose what they choose.",
+  tagline: "I like to turn insights into something colorful.",
   location: "Los Angeles, CA",
   email: "vnlam@usc.edu",
   linkedin: "https://www.linkedin.com/in/vyda-lam",
@@ -38,7 +38,7 @@ window.SITE = {
       { id: "nsac", title: "National Student Advertising Competition", projects: [
         { id: "nfl", star: true, title: "NFL: Play for More", role: "Executive Strategist", org: "National Football League", dates: "Sept 2025 to May 2026", year: "2026", color: "#FF8161",
           line: "1st at District 15, 7th of 103 nationally.",
-          strategy: "Organized four teams' work into 4 segmentations, 3 sub-themes and one collective message: Play for More.", result: "1st at District 15, UCSD's first ever, and 7th of 103 teams nationally.", goal: "Appeal to women, youth and Latino audiences while promoting youth initiatives like flag football.", audience: "Women, youth and Latino audiences.", learned: "How to manage cross-functional teams on an ambiguous project.", did: ["Executive strategist on an eight-month campaign.", "Condensed the plan into a presentation for the NFL Marketing C-Suite."],
+          strategy: "Organized four teams' work into 4 segmentations, 3 sub-themes and one collective message: Play for More.", result: "1st at District 15, UCSD's first ever, and 7th of 103 teams nationally.", goal: "Appeal to women, youth and Latino audiences while promoting youth initiatives like flag football.", audience: "Women, youth and Latino audiences.", learned: "How to manage cross-functional teams on an ambiguous project.", did: ["Condensed an eight-month campaign into a pitch for the NFL Marketing C-Suite.", "Coached the presenters.", "Brought four teams' work together under one message."],
           parts: [
             { title: "Problem and opportunity", description: "The cover, the problem and the opportunity.", src: ["nfl-01.jpg", "nfl-02.jpg", "nfl-03.jpg"] },
             { title: "People and insight", description: "Personas, barriers and the strategy.", src: ["nfl-04.jpg", "nfl-05.jpg"] },
@@ -50,7 +50,7 @@ window.SITE = {
           ] },
         { id: "att", star: true, title: "AT&T", role: "Creative Strategist", org: "AT&T", dates: "Sept 2024 to April 2025", year: "2025", color: "#FFC1A6",
           line: "2nd at District 15.",
-          audience: "Gen Z.", strategy: "Combined 500+ consumer surveys with secondary research on the telecom industry to ideate 18+ deliverables across experiential, social, out-of-home and PR.", result: "2nd at District 15 after a 20-minute pitch to industry professionals.", goal: "Convey \"Connecting Changes Everything\" to Gen Z.", learned: "How to build a unique value proposition and a differentiated marketing plan, and how to present it as a speaker.", did: ["Made the \"I know a guy, who knows a guy\" video.", "Analyzed 500+ consumer responses.", "Presented the 20-minute pitch."],
+          audience: "Gen Z.", strategy: "Combined 500+ consumer surveys with secondary research on the telecom industry to ideate 18+ deliverables across experiential, social, out-of-home and PR.", result: "2nd at District 15 after a 20-minute pitch to industry professionals.", goal: "Convey \"Connecting Changes Everything\" to Gen Z.", learned: "How to build a unique value proposition and a differentiated marketing plan, and how to present it as a speaker.", did: ["Made the \"I know a guy, who knows a guy\" video.", "Analyzed 500+ consumer responses to guide the ideas.", "Presented the 20-minute pitch as a speaker."],
           parts: [
             { title: "Cover", description: "Connecting Changes Everything, Team 556.", src: "att-01.jpg" },
             { title: "Executive summary", description: "The campaign idea for Gen Z.", src: "att-03.jpg" },
@@ -59,15 +59,15 @@ window.SITE = {
           ] },
         { id: "tide", title: "Tide", role: "Strategy Analyst", org: "Tide", dates: "Sept 2023 to April 2024", year: "2024", color: "#FFAD89",
           line: "3rd at District 15.",
-          strategy: "Surveyed 500 people, interviewed 15 and copy tested 10+ activations to shape the campaign.", result: "3rd at District 15. Copy-test scores moved from under 5 to over 8 out of 10.", did: ["Ran the survey and interpreted the results: 500 responses, crosstabulated.", "Ran copy testing on 10+ campaign activations.", "Hosted 15 user-testing interviews."],
+          strategy: "Surveyed 500 people, interviewed 15 and copy tested 10+ activations to shape the campaign.", result: "3rd at District 15. Copy-test scores moved from under 5 to over 8 out of 10.", did: ["Ran a 500-response survey and compared how different groups answered.", "Copy tested 10+ campaign activations.", "Hosted 15 user-testing interviews."],
           parts: [
             { title: "Care on Cold", description: "The campaign: Be the Ripple of Change.", src: ["tide-01.jpg", "tide-02.jpg"] },
             { title: "Survey findings", description: "83% of Tide users feel positively about the brand, but 76% don't know every Tide product works in cold water.", src: ["tide-03.jpg", "tide-04.jpg"] },
             { title: "Positioning", description: "Where the findings led.", src: ["tide-05.jpg"] },
-            { title: "Copy testing", description: "10+ activations tested. Self-reported scores on switching to cold and on awareness moved from under 5 to over 8 out of 10.", src: ["tide-06.jpg"] },
+            { title: "Copy testing", description: "10+ activations tested, which means asking people to rate the ads. Self-reported scores on switching to cold and on awareness moved from under 5 to over 8 out of 10.", src: ["tide-06.jpg"] },
             { title: "Creative and deliverables", description: "The concept and what it became.", src: ["tide-07.jpg", "tide-08.jpg", "tide-09.jpg"] },
             { title: "Media and budget", description: "Channels, timeline and budget.", src: ["tide-10.jpg", "tide-11.jpg", "tide-12.jpg"] },
-            { title: "Conclusion", description: "Projected KPIs and results.", src: ["tide-13.jpg"] }
+            { title: "Conclusion", description: "Projected KPIs (the numbers we measure) and results.", src: ["tide-13.jpg"] }
           ] }
       ] }
     ] },
@@ -76,7 +76,7 @@ window.SITE = {
       { id: "public", title: "Public sector", projects: [
         { id: "oerj", title: "San Diego small business dataset", role: "Project Manager", org: "San Diego County Office of Equity and Racial Justice", dates: "Jan 2025 to Mar 2025", year: "2025", color: "#00B298",
           line: "Led to three more projects with the County.",
-          goal: "Support go-to-market strategy for the County Office of Equity and Racial Justice.", audience: "The County Office of Equity and Racial Justice.", strategy: "Built a Python scraper and a Stata dataset of San Diego small businesses.", result: "A 23,000-record dataset and three more projects with the County.", did: ["Managed a five-person team.", "Built a 23,000-record dataset with Python and Stata."],
+          goal: "Support go-to-market strategy for the County Office of Equity and Racial Justice.", audience: "The County Office of Equity and Racial Justice.", strategy: "Built a Python scraper and a Stata dataset of San Diego small businesses.", result: "A 23,000-record dataset and three more projects with the County.", did: ["Led a five-person team.", "Built a 23,000-record dataset with Python and Stata."],
           parts: [
             { title: "Overview and team", description: "Two project managers and four associates.", src: ["sdc-01.jpg", "sdc-02.jpg", "sdc-team.jpg"] },
             { title: "Small business definition", description: "How the SBA defines a small business and what we tracked.", src: ["sdc-05.jpg", "sdc-06.jpg", "sdc-07.jpg"] },
@@ -99,7 +99,7 @@ window.SITE = {
       { id: "orgs", title: "Student organizations", projects: [
         { id: "triton", star: true, title: "Triton Consulting Group", role: "VP of Marketing", org: "Triton Consulting Group", dates: "Jan 2024 to June 2026", year: "2026", color: "#FF8161",
           line: "Rebrand, with social engagement up 150%.",
-          strategy: "Used attendee feedback to guide the website and social rebrand and the recruitment campaigns.", result: "Social engagement up 150% and turnout up 20% over the previous recruitment cycles.", goal: "Maintain TCG's prestige and keep recruitment and application numbers high.", audience: "Business and tech students at UCSD.", learned: "How to take ownership of something on a tight deadline. I made all the graphics myself, so I taught myself Canva.", did: ["Led the website and social rebrand.", "Ran the largest recruitment cycle in club history."],
+          strategy: "Used attendee feedback to guide the website and social rebrand and the recruitment campaigns.", result: "Social engagement up 150% and turnout up 20% over the previous recruitment cycles.", goal: "Maintain TCG's prestige and keep recruitment and application numbers high.", audience: "Business and tech students at UCSD.", learned: "How to take ownership of something on a tight deadline. I made all the graphics myself, so I taught myself Canva.", did: ["Led the website and social media rebrand.", "Ran the largest recruitment cycle in club history."],
           parts: [
             { group: "Fall 2025 Recruitment: Unlock your Next Mission", title: "Instagram interface", description: "The campaign on our Instagram profile.", src: "tcg-fall-ig-video.mp4" },
             { group: "Fall 2025 Recruitment: Unlock your Next Mission", title: "Sample posts", description: "Recruitment posts, from the teasers to the timeline and event nights.", src: ["tcg-fall-01.jpg", "tcg-fall-02.jpg", "tcg-fall-03.jpg", "tcg-fall-04.jpg", "tcg-fall-05.jpg", "tcg-fall-06.jpg", "tcg-fall-07.jpg", "tcg-fall-08.jpg", "tcg-fall-09.jpg", "tcg-fall-10.jpg", "tcg-fall-11.jpg", "tcg-fall-12.jpg", "tcg-fall-13.jpg", "tcg-fall-14.jpg", "tcg-fall-15.jpg"] },
@@ -109,9 +109,9 @@ window.SITE = {
           ] },
         { id: "productspace", title: "Product Space", role: "Marketing Lead", org: "Product Space, UC San Diego", dates: "May 2025 to June 2026", year: "2026", color: "#FFAD89",
           line: "Account engagement up 200%.",
-          strategy: "Taught go-to-market strategy, product marketing and brand positioning in a 10-week curriculum.", result: "@productspaceatucsd engagement up 200%.", goal: "Get a good turnout at recruitment, then teach the fellows well enough to set them up for their careers and for running the org next year.", did: ["Designed a 10-week product marketing curriculum.", "Led recruitment marketing, including the Campaign Launch flyer.", "Built community through fellow and senior events."],
+          strategy: "Taught go-to-market strategy, product marketing and brand positioning in a 10-week curriculum.", result: "@productspaceatucsd engagement up 200%.", goal: "Get a good turnout at recruitment, then teach the fellows well enough to set them up for their careers and for running the org next year.", did: ["Designed a 10-week product marketing curriculum.", "Led recruitment marketing, including the Campaign Launch flyer.", "Taught the fellows go-to-market strategy, product marketing and brand positioning."],
           parts: [
-            { group: "Curriculum", title: "Lesson plan preview", description: "A small preview of the lesson plan, not the full deck. This is Lesson 4 of the 10-week curriculum I designed: go-to-market foundations, the marketing funnel, acquisition strategy and the PESO media model.", src: ["ps-lesson-01.jpg","ps-lesson-02.jpg","ps-lesson-03.jpg","ps-lesson-04.jpg","ps-lesson-05.jpg","ps-lesson-06.jpg","ps-lesson-07.jpg","ps-lesson-08.jpg","ps-lesson-09.jpg","ps-lesson-10.jpg"] },
+            { group: "Curriculum", title: "Lesson plan preview", description: "A small preview of the lesson plan, not the full deck. This is Lesson 4 of the 10-week curriculum I designed: go-to-market foundations, the marketing funnel, acquisition strategy and the PESO media model (paid, earned, shared and owned media).", src: ["ps-lesson-01.jpg","ps-lesson-02.jpg","ps-lesson-03.jpg","ps-lesson-04.jpg","ps-lesson-05.jpg","ps-lesson-06.jpg","ps-lesson-07.jpg","ps-lesson-08.jpg","ps-lesson-09.jpg","ps-lesson-10.jpg"] },
             { group: "Marketing", title: "Campaign Launch", description: "The flyer I made to promote our Product Space x Adwave Campaign Launch workshop, which walked members through how a campaign goes from ideation to launch.", src: "ps-campaign-launch.jpg" },
             { group: "Community", title: "The fellows", description: "Hanging out with the fellows in LA. The people are the best part of Product Space.", src: "ps-fellows.jpg" },
             { group: "Community", title: "The seniors", description: "Celebrating the Product Space seniors at graduation.", src: "ps-seniors.jpg" }
@@ -164,7 +164,7 @@ window.SITE = {
             { title: "Overview", description: "Our group was one of the top 6 teams with BYOB: Bring Your Own Bowl, and we won merchandise from the company.", src: ["earthmeal-01.jpg"] },
             { title: "The event", description: "A free yoga flow with CorePower and a breakfast bar where you bring the bowl.", src: ["earthmeal-02.jpg", "earthmeal-03.jpg", "earthmeal-04.jpg"] },
             { title: "Social campaign", description: "Three phases: before, during and after the event.", src: ["earthmeal-05.jpg", "earthmeal-06.jpg", "earthmeal-07.jpg", "earthmeal-08.jpg", "earthmeal-09.jpg", "earthmeal-10.jpg", "earthmeal-11.jpg"] },
-            { title: "Measuring success", description: "Five KPIs and the risks to plan for.", src: ["earthmeal-12.jpg", "earthmeal-13.jpg"] }
+            { title: "Measuring success", description: "Five KPIs, the numbers we measure, and the risks to plan for.", src: ["earthmeal-12.jpg", "earthmeal-13.jpg"] }
           ] }
       ] }
     ] }

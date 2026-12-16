@@ -260,3 +260,8 @@ video.art--fit { background: #000; }
 .case { display: grid; grid-template-columns: auto 1fr; gap: .45rem 1rem; margin: 0; font-size: .95rem; line-height: 1.45; }
 .case dt { color: var(--soft); font-weight: 600; white-space: nowrap; }
 .case dd { margin: 0; }
+
+.hero__role { font-size: 1.05rem; margin-top: 1.6rem; }
+.hero__role + .hero__hint { margin-top: .6rem; }
+.fx { cursor: pointer; text-decoration: underline dotted var(--brush, #FF8161); text-decoration-thickness: 2px; text-underline-offset: 4px; border-radius: 3px; }
+.fx:hover, .fx:focus-visible { background: color-mix(in srgb, #FFC1A6 45%, transparent); outline: none; }
